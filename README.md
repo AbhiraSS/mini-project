@@ -72,4 +72,7 @@ The Power BI report has three interactive pages:
 - **Most listed cars were manufactured around 2010–2018**, with total KM driven peaking around 2012–2013. The drop after 2018 reflects the small number of recent listings.
 
 ### Data quality note
-- The scatter plot shows a few extreme outliers (for example, about 10M km on a single listing). These are likely data-entry errors and could be cleaned or capped in future iterations.[mini pro.pdf](https://github.com/user-attachments/files/35974243/mini.pro.pdf)
+- The scatter plot shows a few extreme outliers (for example, about 10M km on a single listing). These are likely data-entry errors and could be cleaned or capped in future iterations.<img width="986" height="762" alt="Screenshot 2026-12-07 155522" src="https://github.com/user-attachments/assets/1c48d966-8477-4efa-8fe7-a263668585fe" />
+<img width="988" height="761" alt="Screenshot 2026-12-07 155453" src="https://github.com/user-attachments/assets/1e3e3213-7380-4886-840c-88a4fa0e7392" />
+<img width="1314" height="855" alt="Screenshot 2026-12-07 155417" src="https://github.com/user-attachments/assets/e19f3ad9-152a-4d08-a29c-bd5eb00810db" />
+
